@@ -10,7 +10,7 @@ React · TypeScript · JavaScript · HTML · CSS · Git
 ### 📌 Projects
 - 🍅 Pomodoro App – [Live](https://stylish-pomodoro-app.netlify.app/) · [Code](https://github.com/confett0/pomodoro-app)
 - 🛒 E-commerce – [Live](https://aesthetic-halva-3fb25d.netlify.app/) · [Code](https://github.com/confett0/audiophile-ecommerce)
-- 🔗 QR code generator – [Live](qr-code-printer.netlify.app) · [Code](https://github.com/confett0/qrcode-generator)
+- 🔗 QR code generator – [Live](https://qr-code-printer.netlify.app/) · [Code](https://github.com/confett0/qrcode-generator)
 
 ### 📫 Contact
 - Email: elenasaia.dev@gmail.com
