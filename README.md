@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi, I'm Elena 👋
 
-<!--
-**confett0/confett0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a frontend developer focused on React and TypeScript.
 
-Here are some ideas to get you started:
+I enjoy building clean, accessible and user-friendly interfaces, with attention to both code quality and user experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Tech
+React · TypeScript · JavaScript · HTML · CSS · Git
+
+### 📌 Projects
+- 🍅 Pomodoro App – [Live](https://stylish-pomodoro-app.netlify.app/) · [Code](https://github.com/confett0/pomodoro-app)
+- 🛒 E-commerce – [Live](https://aesthetic-halva-3fb25d.netlify.app/) · [Code](https://github.com/confett0/audiophile-ecommerce)
+- 🔗 QR code generator – [Live](qr-code-printer.netlify.app) · [Code](https://github.com/confett0/qrcode-generator)
+
+### 📫 Contact
+- Email: elenasaia.dev@gmail.com
